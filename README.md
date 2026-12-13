@@ -53,7 +53,7 @@ pwsh -File tools/verify.ps1
 
 The script builds the projects and runs native, network, launcher and Windows Forms tests. The GUI tests require an interactive Windows desktop. Automated checks cover the tools and libraries; gameplay needs separate testing once the game adapter exists.
 
-The source tree also contains experimental player-input, upgrade-selection and gameplay-transport adapters. They are developer components, not playable multiplayer controls, and are not enabled in the packaged connection preview. See the [native adapter limits](native/README.md#experimental-player-adapters). The checked-in Windows package is not automatically rebuilt when these sources change.
+The source tree also contains experimental player-input, upgrade-selection and gameplay-transport adapters. They are developer components, not playable multiplayer controls, and are not enabled in the packaged connection preview. See the [native adapter limits](native/README.md#experimental-player-adapters). The checked-in Windows package is not automatically rebuilt when these sources change and still contains the 2.1.6-bound native bridge; rebuild it on Windows before testing the 3.0.1 diagnostics.
 
 Component documentation:
 
@@ -62,7 +62,7 @@ Component documentation:
 - [Session and progression API](src/Wsm.Core/README.md)
 - [Native inspection bridge](native/README.md)
 
-The in-game connection panel has been tested with game **2.1.6**, Unity **6000.0.74f1** and IL2CPP metadata **31** (Steam app **3669620**). Other game versions have not been tested. See the developer guide for [inspection and runtime preparation](docs/DEVELOPMENT.md#inspect-and-prepare) and [game-probe save precautions](docs/DEVELOPMENT.md#game-probes-and-save-data).
+The current source targets game **3.0.1** (Steam build **27091589**), Unity **6000.0.74f1** and IL2CPP metadata **31** (Steam app **3669620**). The version-bound upgrade diagnostics admit the 3.0.1 Windows x64 image; the in-game panel and adapters were last runtime-tested with **2.1.6**, so runtime validation against 3.0.1 on Windows is still pending. Other game versions have not been tested. See the developer guide for [inspection and runtime preparation](docs/DEVELOPMENT.md#inspect-and-prepare) and [game-probe save precautions](docs/DEVELOPMENT.md#game-probes-and-save-data).
 
 ## Help and contributions
 

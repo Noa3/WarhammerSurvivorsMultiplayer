@@ -29,8 +29,8 @@ int wmain(int argc, wchar_t** argv) {
     error.clear();
     check("same named unsupported files refused", !wsm::verify_upgrade_pass_files(assembly, metadata, error) && !error.empty());
     // Correct lengths must not substitute for the pinned content digest.
-    { std::ofstream file(assembly, std::ios::binary | std::ios::trunc); file.seekp(115045375); file.put('\0'); }
-    { std::ofstream file(metadata, std::ios::binary | std::ios::trunc); file.seekp(27884159); file.put('\0'); }
+    { std::ofstream file(assembly, std::ios::binary | std::ios::trunc); file.seekp(115215359); file.put('\0'); }
+    { std::ofstream file(metadata, std::ios::binary | std::ios::trunc); file.seekp(27943015); file.put('\0'); }
     error.clear();
     check("correct lengths with wrong hashes refused",
           !wsm::verify_upgrade_pass_files(assembly, metadata, error) && error == "Unsupported version-file SHA256");

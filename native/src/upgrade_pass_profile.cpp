@@ -8,13 +8,13 @@
 
 namespace wsm {
 namespace {
-constexpr std::uint64_t kAssemblyBytes = 115045376;
-constexpr std::uint64_t kMetadataBytes = 27884160;
-constexpr DWORD kImageBytes = 118001664;
-constexpr char kAssemblyHash[] = "840e1f68d5e8110d05ab0aff9087c36da75ccb5998566dccc17bc96605f94791";
-constexpr char kMetadataHash[] = "f7b632c69bd5ea2dcbb41e96e4f78689e41d23ba37e1edf8780db2e8909e7ace";
-constexpr char kOriginalMethodHash[] = "029a955dc59cfc301a70fa4fa05643b77967d8172784621c9801e2e35e8bd7f2";
-constexpr char kRedirectedMethodHash[] = "86c4a1e8ec549d1939355674bd045867dfc4b356b7589f8ad42a577db8d06767";
+constexpr std::uint64_t kAssemblyBytes = 115215360;
+constexpr std::uint64_t kMetadataBytes = 27943016;
+constexpr DWORD kImageBytes = 118169600;
+constexpr char kAssemblyHash[] = "b03f4dc34ca674c9649f001717a618252510a26f196353bd993f3180209b8488";
+constexpr char kMetadataHash[] = "d91267633463b545b9da23b63092896e5ed5a23a56498d12234fd368fa841e78";
+constexpr char kOriginalMethodHash[] = "919202d813e792f40a7585c90acd6884b593619f0893c67907e50a5199a34089";
+constexpr char kRedirectedMethodHash[] = "2bc7afecee5a3999f08eed2a3339e07c9e8fd605c232276613b73e16cdbb6d07";
 
 void checked(NTSTATUS status, const char* operation) {
     if (status < 0) throw std::runtime_error(std::string(operation) + " failed, NTSTATUS=" + std::to_string(status));

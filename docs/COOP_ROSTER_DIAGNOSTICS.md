@@ -6,10 +6,13 @@ network players, provide bots or deliver playable multiplayer. The ordinary
 `Start-WSM.cmd` / `play` path does not enable it and clears an inherited roster
 command directory.
 
-The current contract was exercised with Warhammer Survivors 2.1.6, Steam build
-26581996, Unity 6000.0.74f1 on Windows x64. It is an experimental internal game
-contract, not an officially supported mod API. Missing or incompatible required
-metadata stops initialization; no hard-coded object or method offsets are used.
+The recorded evidence below was collected with Warhammer Survivors 2.1.6, Steam
+build 26581996, Unity 6000.0.74f1 on Windows x64. The source profile has since
+been updated for game 3.0.1 (Steam build 27091589); the runtime observations in
+this document still refer to 2.1.6 and have not been repeated on 3.0.1. It is an
+experimental internal game contract, not an officially supported mod API. Missing
+or incompatible required metadata stops initialization; the roster contract
+itself uses no hard-coded object or method offsets.
 
 ## Ownership and safety
 

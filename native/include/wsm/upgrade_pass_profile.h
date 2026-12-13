@@ -5,12 +5,12 @@
 #include <string>
 
 namespace wsm {
-// Only the explicitly verified 2.1.6 Windows x64 image is admitted.
-inline constexpr std::uint32_t kUpgradePassMethodRva = 0x49a7400;
+// Only the explicitly verified 3.0.1 Windows x64 image is admitted.
+inline constexpr std::uint32_t kUpgradePassMethodRva = 0x49e4050;
 inline constexpr std::uint32_t kUpgradePassMethodSize = 1365;
-inline constexpr std::uint32_t kUpgradePassBranchRva = 0x49a773b;
-inline constexpr std::uint32_t kUpgradePassPatchRva = 0x49a773d;
-inline constexpr std::uint32_t kUpgradePassContinueRva = 0x49a7866;
+inline constexpr std::uint32_t kUpgradePassBranchRva = 0x49e438b;
+inline constexpr std::uint32_t kUpgradePassPatchRva = 0x49e438d;
+inline constexpr std::uint32_t kUpgradePassContinueRva = 0x49e44b6;
 inline constexpr unsigned char kUpgradePassOriginalByte = 0xed;
 inline constexpr unsigned char kUpgradePassRedirectByte = 0x25;
 
